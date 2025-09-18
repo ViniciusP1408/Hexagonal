@@ -1,0 +1,17 @@
+# Build
+target/
+
+# IDE / Editor
+.idea/
+.vscode/
+
+# SO / misc
+.DS_Store
+
+# Banco H2 e dados locais
+data/
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
